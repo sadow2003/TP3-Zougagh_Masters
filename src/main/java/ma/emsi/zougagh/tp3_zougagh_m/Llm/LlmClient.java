@@ -26,7 +26,7 @@ public class LlmClient {
         // 2. Build the Model
         ChatModel model = GoogleAiGeminiChatModel.builder()
                 .apiKey(apiKey)
-                .modelName("gemini-2.5-flash") // ou un autre modèle
+                .modelName("gemini-2.5-flash")// ou un autre modèle
                 .build();
         this.chatMemory = MessageWindowChatMemory.withMaxMessages(10);
         // 3. Create and return the service
