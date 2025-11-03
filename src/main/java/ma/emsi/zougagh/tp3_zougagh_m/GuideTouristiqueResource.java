@@ -15,11 +15,11 @@ public class GuideTouristiqueResource {
     GuideTouristique guideService;
 
     @GET
-    @Path("lieu/{ville_ou_pays}")
+    @Path("lieu/{ville_ou_pays}/{nombre}")
     @Produces(MediaType.APPLICATION_JSON) // On produit du JSON
-    public String getInfosTouristiques(@PathParam("ville_ou_pays") String lieu) {
+    public String getInfosTouristiques(@PathParam("ville_ou_pays") String lieu,@PathParam("nombre") int nombre) {
 
         // Appelle le LLM et retourne directement la chaîne JSON
-        return guideService.obtenirInfos(lieu);
+        return guideService.obtenirInfos(lieu,nombre);
     }
 }
